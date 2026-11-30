@@ -1,0 +1,1 @@
+"""Prompt Automation Challenge application."""
